@@ -1,0 +1,7 @@
+import java.util.Scanner;
+
+public class PatternDisplayModule {
+
+    // Right Triangle Star Pattern
+    public static void rightTriangle(int n) {
+        for (int i =
